@@ -1,0 +1,5 @@
+__MACOSX/
+workbuudy/
+preview-*.png
+deploy-result.json
+.github-token.tmp
